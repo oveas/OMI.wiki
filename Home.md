@@ -1,5 +1,6 @@
-![OMI Logo](https://oveas.net/oveas/omilogo.png)
 # OMI proves everything can be done in plain DCL!
+
+![OMI Logo](https://oveas.net/oveas/omilogo.png)
 
 OMI is a DCL application which can be used to create menu structures and handle all I/O for all kind of interactive procedures.
 Even though OMI is written completely in DCL, it is a full programming environment, with client/server support (unattended modules using mailboxes to communicate), a full-blown calculator with floating point support, string encryption and more!
