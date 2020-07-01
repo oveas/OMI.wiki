@@ -1,3 +1,4 @@
+![OMI Logo](https://oveas.net/oveas/omilogo.png)
 # OMI proves everything can be done in plain DCL!
 
 OMI is a DCL application which can be used to create menu structures and handle all I/O for all kind of interactive procedures.
